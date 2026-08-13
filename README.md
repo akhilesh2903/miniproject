@@ -12,5 +12,6 @@ Built with:
 2. Run `npm install` in the frontend folder
 3. Configure backend and start the servers
 
+
 ## Author
 Akhilesh
